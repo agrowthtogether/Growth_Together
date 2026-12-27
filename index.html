@@ -2,639 +2,259 @@
 <html lang="fr" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <script>(function(){var d=document.documentElement;d.classList.add('js');var t='dark';try{var s=localStorage.getItem('gt-theme');if(s==='light'||s==='dark')t=s;}catch(e){}d.setAttribute('data-theme',t);})();</script>
+  <script>(function(d){d.classList.add('js');try{if(localStorage.getItem('gt-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Growth Together (GT) | Ground. Grow. Widen.</title>
-  <meta name="description" content="Growth Together – Association à but non lucratif dédiée à l'éveil et l'accompagnement de la jeunesse africaine vers l'entrepreneuriat, l'excellence et la transformation personnelle.">
-  <!-- Aperçu des liens partagés (WhatsApp, LinkedIn, Facebook…).
-       Les adresses doivent rester absolues : les mettre à jour si le domaine change. -->
+  <title>Growth Together | Grandir ensemble est durable</title>
+  <meta name="description" content="Association à but non lucratif basée à Casablanca, Growth Together accompagne la jeunesse africaine vers l'entrepreneuriat, le leadership et l'épanouissement personnel.">
+  <!-- Aperçu des liens partagés. Les adresses doivent rester absolues : les changer si le domaine change. -->
+  <link rel="canonical" href="https://gtogether.netlify.app/">
   <meta property="og:url" content="https://gtogether.netlify.app/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Growth Together">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Growth Together (GT) | Ground. Grow. Widen.">
-  <meta property="og:description" content="Growth Together – Association à but non lucratif dédiée à l'éveil et l'accompagnement de la jeunesse africaine vers l'entrepreneuriat, l'excellence et la transformation personnelle.">
+  <meta property="og:title" content="Growth Together | Grandir ensemble est durable">
+  <meta property="og:description" content="Association à but non lucratif basée à Casablanca, Growth Together accompagne la jeunesse africaine vers l'entrepreneuriat, le leadership et l'épanouissement personnel.">
   <meta property="og:image" content="https://gtogether.netlify.app/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  
-  <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-
-  <!-- Polices Officielles du Design System : Satoshi & Open Sans -->
   <link rel="preconnect" href="https://api.fontshare.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap">
-
-  <!-- Icônes Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Stylesheets -->
-  <link rel="preload" as="image" href="assets/photos/forum/hero-forum-2400.webp" imagesrcset="assets/photos/forum/hero-forum-1200.webp 1200w, assets/photos/forum/hero-forum-2400.webp 2400w" imagesizes="100vw">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/style.css">
-
-  <!-- Prévention du FOUC de thème -->
-  <script>
-    const savedTheme = localStorage.getItem('gt-theme');
-    if (savedTheme === 'dark' || savedTheme === 'light') {
-      document.documentElement.setAttribute('data-theme', savedTheme);
-    }
-  </script>
 </head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
 
-<body class="has-photo-hero">
-  <!-- Lien d'évitement accessibilité (WCAG 2.1 AA) -->
-  <a href="#main-content" class="sr-only-focusable">Aller au contenu principal</a>
-
-  <!-- Barre de Navigation Supérieure -->
-  <header>
-    <nav class="navbar" id="navbar" aria-label="Navigation principale">
-      <div class="container nav-container">
-        <a href="index.html" class="nav-brand" aria-label="Accueil Growth Together">
-          <img src="assets/Fichier 239gt logo.svg" alt="Growth Together" class="nav-logo-svg" height="38">
-        </a>
-
-        <div class="nav-menu" id="nav-menu">
-          <a href="#piliers" class="nav-link">Piliers</a>
-          <a href="#mission" class="nav-link">Mission</a>
-          <a href="#objectifs" class="nav-link">Objectifs</a>
-          <a href="#actions" class="nav-link">Actions</a>
-          <a href="pages/membres-ag.html" class="nav-link">Équipe</a>
-          <a href="forum/index.html" class="nav-link">Forum 2026</a>
-          <a href="#contact" class="nav-link">Contact</a>
-          <a href="#contact" class="btn btn-primary nav-menu-cta">Rejoindre GT</a>
-        </div>
-
-        <div class="nav-actions">
-          <a href="#contact" class="btn btn-primary btn-sm">Rejoindre GT</a>
-          <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav-menu">
-            <i class="fas fa-bars" aria-hidden="true"></i>
-          </button>
-        </div>
-      </div>
-    </nav>
+  <header class="barre">
+    <div class="large">
+      <a class="logo" href="index.html"><img src="assets/logo-gt.svg" alt="Growth Together, accueil" width="1001" height="122"></a>
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <a href="index.html#mission">Mission</a>
+        <a href="index.html#actions">Actions</a>
+        <a href="pages/membres-ag.html">Équipe</a>
+        <a href="forum/index.html">Forum 2026</a>
+        <a class="btn btn-bleu" href="index.html#contact">Rejoindre GT</a>
+      </nav>
+      <button class="icone" id="theme" type="button" aria-label="Changer de thème">
+        <svg class="soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500Z"/></svg>
+      </button>
+      <button class="icone ouvrir" id="ouvrir" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <svg class="barres" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <svg class="croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
   </header>
 
-  <!-- Contenu Principal -->
-  <main id="main-content">
-    
-    <!-- 1. Hero Section (Ground. Grow. Widen.) -->
-    <section class="hero-section hero-full" id="hero">
-      <!-- Photo de groupe du Forum 2025 (1ère édition), en fond plein écran -->
-      <div class="hero-media" aria-hidden="true">
-        <img src="assets/photos/forum/hero-forum-2400.webp"
-             srcset="assets/photos/forum/hero-forum-1200.webp 1200w, assets/photos/forum/hero-forum-2400.webp 2400w"
-             sizes="100vw" alt="" width="2400" height="1600" fetchpriority="high" decoding="async">
-      </div>
-
-      <div class="container hero-full-inner">
-        <div class="hero-content reveal">
-          <span class="hero-pill">Ground. Grow. Widen.™</span>
-          <h1 class="hero-title">Grandir seul est possible, <span class="hero-title-accent">grandir ensemble</span> est durable.</h1>
-          <p class="hero-description">
-            Growth Together accompagne la jeunesse africaine vers l'entrepreneuriat, le leadership et l'émancipation personnelle. Ensemble, bâtissons un continent où chaque jeune est acteur de son propre changement.
-          </p>
-          <div class="hero-actions">
-            <a href="#piliers" class="btn btn-primary btn-lg">Découvrir la démarche <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
-            <a href="forum/index.html" class="btn btn-accent btn-lg">Forum 2026 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-          </div>
+  <main id="contenu">
+    <div class="large hero">
+      <div class="hero-texte">
+        <h1>Grandir seul est possible, grandir ensemble est durable.</h1>
+        <p>Growth Together accompagne la jeunesse africaine vers l'entrepreneuriat, le leadership et l'épanouissement personnel.</p>
+        <div class="actions">
+          <a class="btn btn-orange" href="#contact">Rejoindre GT</a>
+          <a class="btn btn-trait" href="forum/index.html">Revivre le Forum 2026</a>
         </div>
       </div>
-
-      <a href="#piliers" class="hero-scroll" aria-label="Défiler vers la suite de la page">
-        <span>Défiler</span>
-        <i class="fas fa-chevron-down" aria-hidden="true"></i>
-      </a>
-    </section>
-
-    <!-- 2. Framework des 3 Piliers (Ground, Grow, Widen) -->
-    <section class="pillars-section" id="piliers">
-      <div class="container">
-        <div class="section-header text-center reveal">
-          <span class="section-tag">Notre Philosophie d'Action</span>
-          <h2 class="section-title">Le triptyque de transformation : <span class="text-elan">Ground. Grow. Widen.</span></h2>
-          <p class="section-subtitle text-center">
-            Chaque action de notre association s'inscrit dans cette démarche en trois temps, garante d'un développement personnel et entrepreneurial durable.
-          </p>
-        </div>
-
-        <div class="pillars-grid">
-          <!-- Pilier 1 : Ground -->
-          <article class="pillar-card reveal reveal-delay-1">
-            <div class="pillar-header">
-              <span class="badge badge-pillar">Étape 01</span>
-              <span class="pillar-step">01</span>
-            </div>
-            <h3 class="pillar-name">Ground — Ancrer</h3>
-            <p class="pillar-principle">Toute progression commence par un point de départ assumé sans jugement.</p>
-            <p class="text-muted" style="font-size: var(--gt-text-sm);">
-              Identifier son potentiel brut, surmonter l'inhibition et poser des bases saines. Il n'y a pas d'ambition durable sans lucidité et acceptation de soi.
-            </p>
-            <blockquote class="pillar-quote">
-              « Il n’y a pas de honte à commencer, seulement du courage. »
-            </blockquote>
-          </article>
-
-          <!-- Pilier 2 : Grow -->
-          <article class="pillar-card reveal reveal-delay-2">
-            <div class="pillar-header">
-              <span class="badge badge-pillar">Étape 02</span>
-              <span class="pillar-step">02</span>
-            </div>
-            <h3 class="pillar-name">Grow — Grandir</h3>
-            <p class="pillar-principle">Le mouvement régulier crée la transformation durable.</p>
-            <p class="text-muted" style="font-size: var(--gt-text-sm);">
-              Acquérir des outils concrets, cultiver la rigueur, tester ses projets et apprendre avec constance. Chaque petit pas régulier forge l'excellence.
-            </p>
-            <blockquote class="pillar-quote">
-              « Chaque petit pas compte plus que le résultat final. »
-            </blockquote>
-          </article>
-
-          <!-- Pilier 3 : Widen -->
-          <article class="pillar-card reveal reveal-delay-3">
-            <div class="pillar-header">
-              <span class="badge badge-accent">Étape 03</span>
-              <span class="pillar-step">03</span>
-            </div>
-            <h3 class="pillar-name">Widen — Rayonner</h3>
-            <p class="pillar-principle">On ne grandit jamais seul ; la réussite individuelle devient levier collectif.</p>
-            <p class="text-muted" style="font-size: var(--gt-text-sm);">
-              Partager son expérience, créer des opportunités, inspirer son entourage et bâtir des ponts panafricains durables pour les générations suivantes.
-            </p>
-            <blockquote class="pillar-quote">
-              « Ta progression inspire celle de quelqu’un d’autre. »
-            </blockquote>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Chiffres Clés / Impact (avec Compteurs Animés) -->
-    <section class="stats-section" aria-label="Chiffres clés et impact">
-      <div class="container">
-        <div class="stats-grid">
-          <div class="stat-item reveal">
-            <div class="stat-number counter-animated" data-target="2024">2024</div>
-            <div class="stat-label">Année de création</div>
-          </div>
-          <div class="stat-item reveal reveal-delay-1">
-            <div class="stat-number counter-animated" data-target="100" data-suffix="+">100+</div>
-            <div class="stat-label">Participants mobilisés</div>
-          </div>
-          <div class="stat-item reveal reveal-delay-2">
-            <div class="stat-number counter-animated" data-target="6">6</div>
-            <div class="stat-label">Objectifs stratégiques</div>
-          </div>
-          <div class="stat-item reveal reveal-delay-3">
-            <div class="stat-number counter-animated" data-target="8" data-suffix="+">8+</div>
-            <div class="stat-label">Pays représentés</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Notre Mission & Vision -->
-    <section class="mission-section" id="mission">
-      <div class="container">
-        <div class="mission-grid">
-          <div class="mission-text reveal">
-            <span class="section-tag">Notre Mission</span>
-            <h2 class="section-title">Éveiller et déployer le potentiel de la <span class="text-elan">jeunesse africaine</span></h2>
-            <p>
-              Fondée en octobre 2024 à Casablanca, <strong>Growth Together (GT)</strong> est une association à but non lucratif régie par la législation marocaine. Areligieuse, apolitique et non syndicale, notre organisation est née d'une certitude partagée : chaque jeune africain porte en lui la capacité de transformer sa vie et son environnement.
-            </p>
-            <p>
-              Nous mettons à sa disposition les outils méthodologiques, un réseau bienveillant et un accompagnement rigoureux pour lui permettre d'entreprendre, de se former et d'exceller.
-            </p>
-          </div>
-
-          <div class="mission-visual reveal reveal-delay-2">
-            <img src="assets/photos/forum/IMG_0259.webp"
-                 alt="Une jeune intervenante prend la parole au pupitre lors du Forum Growth Together à l'ESCA Casablanca"
-                 loading="lazy" width="600" height="380" style="object-position: 60% 30%;">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 bis. Notre Vision : bandeau pleine largeur -->
-    <section class="vision-band" id="vision" aria-labelledby="vision-title">
-      <img class="vision-band-bg" src="assets/photos/forum/IMG_0280.webp" alt="" aria-hidden="true" loading="lazy">
-      <div class="container vision-band-inner reveal">
-        <h2 class="vision-band-label" id="vision-title">Notre vision</h2>
-        <blockquote class="vision-band-quote">
-          <p>« Éveillés pour réveiller une génération de jeunes africains acteur de sa propre transformation. »</p>
-        </blockquote>
-      </div>
-    </section>
-
-    <!-- 5. Nos 6 Objectifs Stratégiques -->
-    <section class="objectives-section" id="objectifs">
-      <div class="container">
-        <div class="section-header text-center reveal">
-          <span class="section-tag">Engagements Concrets</span>
-          <h2 class="section-title">Nos 6 objectifs fondamentaux</h2>
-          <p class="section-subtitle text-center">
-            Une feuille de route pragmatique qui structure l'ensemble de nos programmes et interventions.
-          </p>
-        </div>
-
-        <div class="objectives-layout">
-          <figure class="objectives-photo reveal">
-            <img src="assets/photos/forum/IMG_0464.webp"
-                 alt="Une participante souriante lors du Forum Growth Together 2026"
-                 loading="lazy" width="560" height="640">
-          </figure>
-
-        <div class="objectives-grid">
-          <article class="gt-card objective-card reveal">
-            <span class="objective-number">01</span>
-            <h3>Information & Accès aux Bourses</h3>
-            <p>Être un relais d'information accessible sur les opportunités éducatives, concours et bourses pour les jeunes qui en sont souvent éloignés.</p>
-          </article>
-
-          <article class="gt-card objective-card reveal reveal-delay-1">
-            <span class="objective-number">02</span>
-            <h3>Excellence & Esprit d'Initiative</h3>
-            <p>Encourager la rigueur académique, la prise d'initiative et l'audace entrepreneuriale au sein des universités et écoles supérieures.</p>
-          </article>
-
-          <article class="gt-card objective-card reveal reveal-delay-2">
-            <span class="objective-number">03</span>
-            <h3>Compétences Clés & Soft Skills</h3>
-            <p>Accompagner le développement des aptitudes indispensables : communication percutante, leadership éthique, négociation et langues.</p>
-          </article>
-
-          <article class="gt-card objective-card reveal">
-            <span class="objective-number">04</span>
-            <h3>Méthodes d'Apprentissage Efficaces</h3>
-            <p>Former les élèves et étudiants aux techniques modernes de mémorisation, d'organisation personnelle et de productivité intellectuelle.</p>
-          </article>
-
-          <article class="gt-card objective-card reveal reveal-delay-1">
-            <span class="objective-number">05</span>
-            <h3>Confiance en Soi & Prise de Parole</h3>
-            <p>Travailler la présence scénique, l'autodiscipline, l'estime de soi et l'alignement avec ses talents profonds.</p>
-          </article>
-
-          <article class="gt-card objective-card reveal reveal-delay-2">
-            <span class="objective-number">06</span>
-            <h3>Bien-être Mental & Prévention</h3>
-            <p>Briser le tabou de la dépression et de l'isolement chez les étudiants en promouvant l'écoute mutuelle et l'équilibre psychologique.</p>
-          </article>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Formats d'Action (Activités) -->
-    <section class="actions-section" id="actions">
-      <div class="container">
-        <div class="section-header text-center reveal">
-          <span class="section-tag">Formats de Déploiement</span>
-          <h2 class="section-title">Nos leviers d'action concrets</h2>
-          <p class="section-subtitle text-center">
-            Quatre dispositifs complémentaires pensés pour allier théorie, pratique et ouverture de réseau.
-          </p>
-        </div>
-
-        <div class="actions-grid">
-          <article class="gt-card action-card reveal">
-            <div class="action-photo">
-              <img src="assets/photos/forum/IMG_0223.webp" alt="Participantes attentives pendant un atelier du Forum" loading="lazy" style="object-position: 70% 40%;">
-            </div>
-            <div class="action-icon" aria-hidden="true">
-              <i class="fas fa-graduation-cap"></i>
-            </div>
-            <h3>Formations Pratiques</h3>
-            <p>Ateliers interactifs en petits groupes axés sur la gestion de projet, le pitch, la finance et les compétences transversales.</p>
-          </article>
-
-          <article class="gt-card action-card reveal reveal-delay-1">
-            <div class="action-photo">
-              <img src="assets/photos/forum/IMG_0234.webp" alt="Une intervenante au pupitre de l’ESCA lors du Forum 2025" loading="lazy" style="object-position: center 30%;">
-            </div>
-            <div class="action-icon" aria-hidden="true">
-              <i class="fas fa-users"></i>
-            </div>
-            <h3>Forums Annuels</h3>
-            <p>Rendez-vous phares réunissant experts, investisseurs et jeunes innovateurs autour de conférences inspirantes et de concours de pitch.</p>
-          </article>
-
-          <article class="gt-card action-card reveal reveal-delay-2">
-            <div class="action-photo">
-              <img src="assets/photos/forum/IMG_0385.webp" alt="Un expert écoute les échanges lors d’une conférence" loading="lazy" style="object-position: center 40%;">
-            </div>
-            <div class="action-icon" aria-hidden="true">
-              <i class="fas fa-laptop"></i>
-            </div>
-            <h3>Webinaires Panafricains</h3>
-            <p>Sessions en ligne ouvertes à travers tout le continent pour démocratiser le savoir et faciliter les retours d'expérience d'experts.</p>
-          </article>
-
-          <article class="gt-card action-card reveal reveal-delay-3">
-            <div class="action-photo">
-              <img src="assets/photos/forum/IMG_0471.webp" alt="Rencontre entre un professionnel et une étudiante devant le mur des partenaires" loading="lazy" style="object-position: 35% 30%;">
-            </div>
-            <div class="action-icon" aria-hidden="true">
-              <i class="fas fa-project-diagram"></i>
-            </div>
-            <h3>Réseautage & Mentorat</h3>
-            <p>Mise en relation structurée avec des professionnels établis et des pairs engagés pour accélérer le passage à l'échelle.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Direction & Cofondateurs -->
-    <section class="founders-section" id="direction">
-      <div class="container">
-        <div class="section-header text-center reveal">
-          <span class="section-tag">Gouvernance</span>
-          <h2 class="section-title">Direction & Cofondateurs</h2>
-          <p class="section-subtitle text-center">
-            Les cofondateurs qui portent la vision stratégique et la direction générale de Growth Together.
-          </p>
-        </div>
-
-        <div class="founders-grid">
-          <!-- Joseph Brou Kouame -->
-          <article class="gt-card founder-card reveal">
-            <div class="founder-img-wrapper">
-              <img src="assets/photos/equipe/Joseph_BROU KOUAME.webp" 
-                   style="object-position: 35% 20%;"
-                   alt="Portrait de Joseph Brou Kouame, Président du Conseil Administratif" 
-                   loading="lazy">
-            </div>
-            <div class="founder-content">
-              <span class="founder-role">Cofondateur & Président du CA</span>
-              <h3>Joseph Brou Kouame</h3>
-              <p>Visionnaire et cofondateur de Growth Together, il préside le Conseil Administratif et impulse la direction stratégique de l'organisation.</p>
-            </div>
-          </article>
-
-          <!-- Marie France KRA -->
-          <article class="gt-card founder-card reveal reveal-delay-1">
-            <div class="founder-img-wrapper">
-              <img src="assets/photos/equipe/Marie-France_KRA.webp" 
-                   style="object-position: center 20%;"
-                   alt="Portrait de Marie France KRA, Vice-Présidente et Directrice du Conseil de Contrôle" 
-                   loading="lazy">
-            </div>
-            <div class="founder-content">
-              <span class="founder-role">Cofondatrice & Vice-Présidente</span>
-              <h3>Marie France KRA</h3>
-              <p>Cofondatrice et Directrice du Conseil de Contrôle, elle veille à la bonne gouvernance institutionnelle et à la conformité éthique de la mission.</p>
-            </div>
-          </article>
-
-          <!-- Benjamin ISTEFANAS -->
-          <article class="gt-card founder-card reveal reveal-delay-2">
-            <div class="founder-img-wrapper">
-              <img src="assets/photos/equipe/Benjamin_ISTEFANAS.webp" 
-                   style="object-position: center 15%;"
-                   alt="Portrait de Benjamin ISTEFANAS, Directeur du Conseil Exécutif" 
-                   loading="lazy">
-            </div>
-            <div class="founder-content">
-              <span class="founder-role">Cofondateur & Dir. Conseil Exécutif</span>
-              <h3>Benjamin ISTEFANAS</h3>
-              <p>Cofondateur et à la tête du Conseil Exécutif, il pilote l'opérationnel, les partenariats et la coordination générale des équipes terrain.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="text-center reveal" style="margin-top: var(--gt-space-8);">
-          <a href="pages/membres-ag.html" class="btn btn-secondary">
-            Découvrir l'équipe complète (18 membres) <i class="fas fa-arrow-right" aria-hidden="true"></i>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. Forum 2026 RÉTROSPECTIVE BANNER -->
-    <section class="forum-highlight-section" id="forum-highlight">
-      <div class="container">
-        <div class="forum-highlight-card reveal">
-          <div class="forum-highlight-content">
-            <span class="badge badge-accent"><i class="fas fa-history" aria-hidden="true"></i> Rétrospective Officielle</span>
-            <h2 style="margin-top: var(--gt-space-3);">Forum 2026 : Le grand succès du rassemblement</h2>
-            <p>
-              Le 27 Juin 2026 à l'ESCA Casablanca, plus de 100 jeunes acteurs, porteurs de projets et investisseurs ont fait vibrer l'entrepreneuriat africain. Revivez en images les moments forts, les pitchs d'exception et les ateliers de cette journée historique.
-            </p>
-            
-            <div class="forum-meta-tags">
-              <span class="forum-meta-badge"><i class="fas fa-check-circle" aria-hidden="true"></i> Édition clôturée avec succès</span>
-              <span class="forum-meta-badge"><i class="fas fa-users" aria-hidden="true"></i> 100+ Participants réunis</span>
-              <span class="forum-meta-badge"><i class="fas fa-rocket" aria-hidden="true"></i> 8 Projets pitchés</span>
-              <span class="forum-meta-badge"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> ESCA, Casablanca</span>
-            </div>
-
-            <div style="display: flex; gap: var(--gt-space-4); flex-wrap: wrap;">
-              <a href="forum/index.html" class="btn btn-accent btn-lg">
-                Consulter la rétrospective & Galerie photos <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="forum-highlight-image">
-            <img src="assets/photos/forum-2026/IMG_8554.webp"
-                 alt="Remise d'un prix à un porteur de projet lors du Forum Growth Together 2026"
-                 loading="lazy" width="500" height="280" style="object-position: center 45%;">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Contact & Formulaire Netlify -->
-    <section class="contact-section" id="contact">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">Échange & Synergie</span>
-          <h2 class="section-title">Nous contacter</h2>
-          <p class="section-subtitle">
-            Une question, une envie de rejoindre le mouvement ou une proposition de partenariat ? Écrivez-nous.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-          <!-- Coordonnées et réseaux -->
-          <div class="contact-info reveal">
-            <h3>Restons connectés</h3>
-            <p class="text-muted">
-              Growth Together accueille les étudiants, entrepreneurs, mentors et partenaires institutionnels désireux de participer activement à l'émancipation de la jeunesse.
-            </p>
-
-            <div class="contact-details">
-              <div class="contact-item">
-                <div class="contact-item-icon" aria-hidden="true">
-                  <i class="fas fa-envelope"></i>
-                </div>
-                <div>
-                  <div class="text-muted" style="font-size: var(--gt-text-xs); text-transform: uppercase;">Courriel officiel</div>
-                  <a href="mailto:agrowthtogether@gmail.com" class="text-ardoise" style="font-weight: 600;">agrowthtogether@gmail.com</a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-item-icon" aria-hidden="true">
-                  <i class="fas fa-phone"></i>
-                </div>
-                <div>
-                  <div class="text-muted" style="font-size: var(--gt-text-xs); text-transform: uppercase;">Téléphone</div>
-                  <a href="tel:+2120612843918" class="text-ardoise" style="font-weight: 600;">+212 0612843918</a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-item-icon" aria-hidden="true">
-                  <i class="fas fa-map-marker-alt"></i>
-                </div>
-                <div>
-                  <div class="text-muted" style="font-size: var(--gt-text-xs); text-transform: uppercase;">Siège social</div>
-                  <span class="text-ardoise" style="font-weight: 600;">Casablanca, Maroc</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="social-links" aria-label="Réseaux sociaux officiels">
-              <a href="https://www.linkedin.com/company/agrowthtogether/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Consulter notre page LinkedIn">
-                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-              </a>
-              <a href="https://www.instagram.com/growth_together.a?igsh=MTdxMjJ1Mjh3dGt5Yg==" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Consulter notre profil Instagram">
-                <i class="fab fa-instagram" aria-hidden="true"></i>
-              </a>
-              <a href="https://www.facebook.com/share/1Bh3CekVWM/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Consulter notre page Facebook">
-                <i class="fab fa-facebook-f" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-
-          <!-- Formulaire Netlify Accessible -->
-          <div class="gt-card reveal reveal-delay-1">
-            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-              <input type="hidden" name="form-name" value="contact">
-              
-              <!-- Piège anti-spam pour robots -->
-              <p class="sr-only">
-                <label>Ne pas remplir si vous êtes humain : <input name="bot-field" tabindex="-1"></label>
-              </p>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="contact-name" class="form-label">Nom complet *</label>
-                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="Votre nom" required>
-                </div>
-                <div class="form-group">
-                  <label for="contact-email" class="form-label">Adresse courriel *</label>
-                  <input type="email" id="contact-email" name="email" class="form-input" placeholder="nom@exemple.com" required>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-subject" class="form-label">Objet du message *</label>
-                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="Renseignement, partenariat, adhésion..." required>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-message" class="form-label">Votre message *</label>
-                <textarea id="contact-message" name="message" class="form-textarea" placeholder="Détaillez votre demande..." required></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
-                Envoyer le message <i class="fas fa-paper-plane" aria-hidden="true"></i>
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10. Carte Localisation -->
-    <section class="map-section" aria-label="Localisation géographique">
-      <div class="container">
-        <div class="map-wrapper reveal">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.7745772635904!2d-7.634123523497262!3d33.58521744224095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d296cd8cb487%3A0xcbaecfc38d977da0!2sESCA%20Ecole%20de%20Management!5e0!3m2!1sfr!2sma!4v1714000000000!5m2!1sfr!2sma"
-            title="Localisation de l'ESCA École de Management à Casablanca"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer Institutionnel Nuit Profonde (#091116) -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <!-- 1. Marque & Philosophie -->
-      <div class="footer-brand">
-        <img src="assets/logo.png" alt="Growth Together" class="footer-logo" width="48" height="48">
-        <div class="footer-baseline">Ground. Grow. Widen.™</div>
-        <p class="footer-quote">
-          « Éveillés pour réveiller une génération de jeunes africains acteur de sa propre transformation. »
-        </p>
-      </div>
-
-      <!-- 2. Piliers & Navigation -->
-      <div class="footer-column">
-        <h3>Démarche</h3>
-        <ul class="footer-links">
-          <li><a href="#piliers" class="footer-link">Les 3 Piliers</a></li>
-          <li><a href="#mission" class="footer-link">Notre Mission</a></li>
-          <li><a href="#objectifs" class="footer-link">Objectifs</a></li>
-          <li><a href="#actions" class="footer-link">Formats d'action</a></li>
-        </ul>
-      </div>
-
-      <!-- 3. Équipe & Événements -->
-      <div class="footer-column">
-        <h3>Organisation</h3>
-        <ul class="footer-links">
-          <li><a href="pages/membres-ag.html" class="footer-link">Conseil & Équipe</a></li>
-          <li><a href="forum/index.html" class="footer-link">Rétrospective Forum 2026</a></li>
-          <li><a href="pages/mentions-legales.html" class="footer-link">Mentions Légales</a></li>
-        </ul>
-      </div>
-
-      <!-- 4. Contact & Réseaux -->
-      <div class="footer-column">
-        <h3>Contact</h3>
-        <ul class="footer-links">
-          <li><a href="mailto:agrowthtogether@gmail.com" class="footer-link">agrowthtogether@gmail.com</a></li>
-          <li><a href="tel:+2120612843918" class="footer-link">+212 0612843918</a></li>
-          <li><span class="footer-link">Casablanca, Maroc</span></li>
-        </ul>
+      <div class="tiges">
+        <figure class="tige"><img src="assets/photos/site/tige-ground.webp" alt="Une participante sourit, assise dans le hall de l&#39;ESCA" width="640" height="1185" fetchpriority="high"><figcaption>Ground</figcaption></figure>
+        <figure class="tige"><img src="assets/photos/site/tige-grow.webp" alt="Une intervenante prend la parole au pupitre" width="640" height="1208" fetchpriority="high"><figcaption>Grow</figcaption></figure>
+        <figure class="tige"><img src="assets/photos/site/tige-widen.webp" alt="Une participante du Forum 2026 pose avec le sourire" width="600" height="1937" fetchpriority="high"><figcaption>Widen</figcaption></figure>
       </div>
     </div>
 
-    <!-- Mention légale basse -->
-    <div class="footer-bottom">
-      <div class="container footer-bottom-content">
-        <p>&copy; 2026 Growth Together (GT). Association à but non lucratif. Tous droits réservés.</p>
-        <div class="footer-bottom-actions">
-          <a href="pages/mentions-legales.html">Conditions d'utilisation & Mentions Légales</a>
+    <section class="bloc large" id="demarche">
+      <div class="tete">
+        <h2>Une progression en trois temps</h2>
+        <p>Toutes nos actions suivent le même chemin, du premier pas jusqu'au moment où l'on aide les autres à avancer.</p>
+      </div>
+      <ol class="marches">
+        <li class="marche">
+          <h3>Ground <span>S'ancrer</span></h3>
+          <p>Reconnaître d'où l'on part, sans jugement. Repérer ses forces et poser des bases solides.</p>
+          <q>Il n'y a pas de honte à commencer, seulement du courage.</q>
+        </li>
+        <li class="marche">
+          <h3>Grow <span>Grandir</span></h3>
+          <p>Apprendre, essayer, recommencer. Acquérir des outils concrets et avancer avec régularité.</p>
+          <q>Chaque petit pas compte plus que le résultat final.</q>
+        </li>
+        <li class="marche">
+          <h3>Widen <span>Rayonner</span></h3>
+          <p>Partager son expérience, ouvrir des portes et créer des liens entre jeunes de tout le continent.</p>
+          <q>Ta progression inspire celle de quelqu'un d'autre.</q>
+        </li>
+      </ol>
+    </section>
+
+    <section class="bloc large" id="mission">
+      <div class="duo">
+        <img src="assets/photos/site/public.webp" alt="Le public du Forum dans l&#39;amphithéâtre de l&#39;ESCA" width="1400" height="933" loading="lazy">
+        <div>
+          <h2>Révéler le potentiel de la jeunesse africaine</h2>
+          <p>Growth Together est née à Casablanca en octobre 2024 d'une conviction : chaque jeune Africain peut transformer sa vie et celle de sa communauté.</p>
+          <p>Nous lui apportons des outils, un réseau et un accompagnement pour se former et entreprendre.</p>
+          <p class="doux">L'association est à but non lucratif, areligieuse, apolitique et non syndicale.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="vision" aria-label="Notre vision">
+      <img src="assets/photos/forum/hero-forum-2400.webp" srcset="assets/photos/forum/hero-forum-1200.webp 1200w, assets/photos/forum/hero-forum-2400.webp 2400w" sizes="100vw" alt="Les participants de la première édition du Forum réunis sur scène" width="2400" height="1600" loading="lazy">
+      <blockquote class="display">Éveillés pour réveiller une génération de jeunes Africains, actrice de sa propre transformation.</blockquote>
+    </section>
+
+    <section class="bloc large objectifs" id="objectifs">
+      <div class="objectifs-cote">
+        <div>
+          <h2>Nos six objectifs</h2>
+          <p>Ils guident le choix de nos formations, de nos événements et de nos partenariats.</p>
+          <img src="assets/photos/site/ecoute.webp" alt="Deux participantes écoutent une intervention" width="1400" height="933" loading="lazy">
+        </div>
+      </div>
+      <ul class="liste">
+        <li><h3>Donner accès à l'information</h3><p>Relayer les bourses, les concours et les formations auprès des jeunes qui en entendent rarement parler.</p></li>
+        <li><h3>Encourager l'excellence et l'initiative</h3><p>Soutenir la rigueur dans les études et l'envie d'entreprendre, à l'université comme dans les grandes écoles.</p></li>
+        <li><h3>Développer les compétences clés</h3><p>Travailler la communication, le leadership, la négociation et les langues.</p></li>
+        <li><h3>Apprendre à apprendre</h3><p>Former les élèves et les étudiants à mieux mémoriser, s'organiser et gérer leur temps.</p></li>
+        <li><h3>Prendre confiance et prendre la parole</h3><p>S'exercer à parler en public, gagner en autodiscipline et découvrir ses talents.</p></li>
+        <li><h3>Prendre soin de sa santé mentale</h3><p>Parler de la dépression et de l'isolement chez les étudiants, et créer des espaces d'écoute.</p></li>
+      </ul>
+    </section>
+
+    <section class="bloc large" id="actions">
+      <div class="tete"><h2>Ce que nous organisons</h2></div>
+      <ul class="mosaique">
+        <li>
+          <img src="assets/photos/site/intervenante.webp" alt="Une intervenante au micro, à côté du pupitre de l'ESCA" width="1400" height="933" loading="lazy">
+          <h3>Formations</h3>
+          <p>Des ateliers en petits groupes sur la gestion de projet, le pitch et la finance.</p>
+        </li>
+        <li>
+          <img src="assets/photos/forum-2026/IMG_7812.webp" alt="Quatre intervenants du panel sur scène au Forum 2026" width="1000" height="1333" loading="lazy">
+          <h3>Forums</h3>
+          <p>Un rendez-vous annuel entre jeunes, entrepreneurs et investisseurs, avec un concours de pitch.</p>
+        </li>
+        <li>
+          <img src="assets/photos/site/regie.webp" alt="Deux membres de l'équipe derrière leurs ordinateurs" width="1200" height="853" loading="lazy">
+          <h3>Webinaires</h3>
+          <p>Des sessions en ligne, ouvertes partout sur le continent.</p>
+        </li>
+        <li>
+          <img src="assets/photos/site/reseau.webp" alt="Un professionnel et une participante posent ensemble devant le mur des partenaires" width="1400" height="933" loading="lazy">
+          <h3>Réseautage et mentorat</h3>
+          <p>Des mises en relation avec des professionnels et d'autres jeunes engagés.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="bloc large" id="forum">
+      <div class="panneau ardoise forum-une">
+        <img src="assets/photos/site/groupe-2026.webp" srcset="assets/photos/site/groupe-2026-m.webp 1100w, assets/photos/site/groupe-2026.webp 2200w" sizes="(max-width: 1360px) 94vw, 1360px" alt="Photo de groupe sur scène à la fin du Forum 2026" width="2200" height="1122" loading="lazy">
+        <div>
+          <h2 class="display">Forum 2026, oser pour le changement</h2>
+          <div class="suite">
+            <p>Le 27 juin 2026, l'ESCA de Casablanca a accueilli la deuxième édition de notre forum sur l'entrepreneuriat et l'investissement.</p>
+            <dl class="chiffres">
+              <div><dt>participants</dt><dd>100+</dd></div>
+              <div><dt>projets pitchés</dt><dd>8</dd></div>
+              <div><dt>pays représentés</dt><dd>7</dd></div>
+            </dl>
+            <div class="actions"><a class="btn btn-orange" href="forum/index.html">Voir le bilan et les photos</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloc large" id="equipe">
+      <div class="tete">
+        <h2>Les cofondateurs</h2>
+        <p>Ils dirigent l'association avec une équipe de 18 membres. <a class="lien" href="pages/membres-ag.html">Voir toute l'équipe</a></p>
+      </div>
+      <ul class="fondateurs">
+        <li>
+          <img src="assets/photos/site/joseph.webp" alt="Joseph Brou Kouame" width="720" height="960" loading="lazy">
+          <h3>Joseph Brou Kouame</h3>
+          <p class="role">Président du Conseil administratif</p>
+          <p>Il préside le Conseil administratif et fixe la direction stratégique de l'association.</p>
+        </li>
+        <li>
+          <img src="assets/photos/site/marie-france.webp" alt="Marie France Kra" width="584" height="777" loading="lazy">
+          <h3>Marie France Kra</h3>
+          <p class="role">Vice-présidente, directrice du Conseil de contrôle</p>
+          <p>Elle veille à la bonne gouvernance, à la transparence financière et au respect des statuts.</p>
+        </li>
+        <li>
+          <img src="assets/photos/site/benjamin.webp" alt="Benjamin Istefanas" width="720" height="960" loading="lazy">
+          <h3>Benjamin Istefanas</h3>
+          <p class="role">Directeur du Conseil exécutif</p>
+          <p>Il coordonne les événements, les partenariats et le travail des équipes sur le terrain.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="bloc large" id="contact">
+      <div class="panneau brume contact">
+        <div class="contact-infos">
+          <h2 class="display">Et si on grandissait ensemble ?</h2>
+          <p>Tu veux rejoindre l'association, devenir mentor ou proposer un partenariat ? Écris-nous.</p>
+          <div class="coordonnees">
+            <a href="mailto:agrowthtogether@gmail.com">agrowthtogether@gmail.com</a>
+            <a href="tel:+212612843918">+212 6 12 84 39 18</a>
+            <span>Casablanca, Maroc</span>
+          </div>
+          <div class="reseaux">
+            <a href="https://www.linkedin.com/company/agrowthtogether/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a>
+            <a href="https://www.instagram.com/growth_together.a" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+            <a href="https://www.facebook.com/share/1Bh3CekVWM/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z"/></svg></a>
+          </div>
+        </div>
+        <form class="formulaire" name="contact" method="POST" action="/pages/merci.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="masque" aria-hidden="true"><label>Ne pas remplir : <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div class="champ demi"><label for="name">Nom complet</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+          <div class="champ demi"><label for="email">Adresse e-mail</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="champ"><label for="subject">Objet</label><input type="text" id="subject" name="subject" placeholder="Adhésion, mentorat, partenariat…" required></div>
+          <div class="champ"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn btn-nuit" type="submit">Envoyer le message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="large">
+      <div class="pied-haut">
+        <p class="display">Ground. Grow. Widen.</p>
+        <ul>
+          <li><a href="index.html#mission">Mission</a></li>
+          <li><a href="index.html#objectifs">Objectifs</a></li>
+          <li><a href="index.html#actions">Actions</a></li>
+          <li><a href="pages/membres-ag.html">Équipe</a></li>
+          <li><a href="forum/index.html">Forum 2026</a></li>
+        </ul>
+        <ul>
+          <li><a href="mailto:agrowthtogether@gmail.com">Écrire un e-mail</a></li>
+          <li><a href="tel:+212612843918">+212 6 12 84 39 18</a></li>
+          <li><a href="https://www.linkedin.com/company/agrowthtogether/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/growth_together.a" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1Bh3CekVWM/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <img class="signature" src="assets/logo-gt.svg" alt="" width="1001" height="122" loading="lazy">
+      <div class="pied-bas">
+        <p>© 2026 Growth Together, association à but non lucratif, Casablanca</p>
+        <a href="pages/mentions-legales.html">Mentions légales et confidentialité</a>
       </div>
     </div>
   </footer>
 
-  <!-- Commutateur de Thème Accessible (Light/Dark) -->
-  <button class="theme-toggle-btn" id="theme-toggle" type="button" aria-label="Basculer le mode d'affichage" title="Changer de thème">
-    <i class="fas fa-moon icon-moon" aria-hidden="true"></i>
-    <i class="fas fa-sun icon-sun" aria-hidden="true"></i>
-  </button>
-
-  <!-- Scripts -->
   <script src="js/main.js"></script>
 </body>
 </html>

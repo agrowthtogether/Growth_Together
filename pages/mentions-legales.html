@@ -2,130 +2,59 @@
 <html lang="fr" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <script>(function(){var d=document.documentElement;d.classList.add('js');var t='dark';try{var s=localStorage.getItem('gt-theme');if(s==='light'||s==='dark')t=s;}catch(e){}d.setAttribute('data-theme',t);})();</script>
+  <script>(function(d){d.classList.add('js');try{if(localStorage.getItem('gt-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mentions Légales & Confidentialité | Growth Together</title>
-  <meta name="description" content="Mentions légales, gouvernance associative marocaine et politique de confidentialité de l'association Growth Together (GT).">
-  <!-- Aperçu des liens partagés (WhatsApp, LinkedIn, Facebook…).
-       Les adresses doivent rester absolues : les mettre à jour si le domaine change. -->
+  <title>Mentions légales et confidentialité | Growth Together</title>
+  <meta name="description" content="Mentions légales et politique de confidentialité de l'association Growth Together.">
+  <!-- Aperçu des liens partagés. Les adresses doivent rester absolues : les changer si le domaine change. -->
+  <link rel="canonical" href="https://gtogether.netlify.app/pages/mentions-legales.html">
   <meta property="og:url" content="https://gtogether.netlify.app/pages/mentions-legales.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Growth Together">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Mentions Légales & Confidentialité | Growth Together">
-  <meta property="og:description" content="Mentions légales, gouvernance associative marocaine et politique de confidentialité de l'association Growth Together (GT).">
+  <meta property="og:title" content="Mentions légales et confidentialité | Growth Together">
+  <meta property="og:description" content="Mentions légales et politique de confidentialité de l'association Growth Together.">
   <meta property="og:image" content="https://gtogether.netlify.app/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  
-  <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-
-  <!-- Polices Officielles du Design System : Satoshi & Open Sans -->
   <link rel="preconnect" href="https://api.fontshare.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap">
-
-  <!-- Icônes Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Stylesheets -->
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/style.css">
-
-  <style>
-    .legal-container {
-      padding: var(--gt-space-16) 0 var(--gt-space-20) 0;
-    }
-    .legal-content {
-      max-width: 68ch; /* Règle d'or de confort de lecture */
-      margin: 0 auto;
-    }
-    .legal-content h1 {
-      margin-bottom: var(--gt-space-6);
-    }
-    .legal-content h2 {
-      margin-top: var(--gt-space-10);
-      margin-bottom: var(--gt-space-3);
-      font-size: var(--gt-text-2xl);
-      color: var(--gt-color-bleu-ardoise);
-      border-bottom: 1px solid var(--gt-border-subtle);
-      padding-bottom: var(--gt-space-2);
-    }
-    [data-theme="dark"] .legal-content h2 {
-      color: var(--gt-color-bleu-brume);
-    }
-    .legal-content p, .legal-content li {
-      color: var(--gt-text-muted);
-      line-height: var(--gt-leading-normal);
-      margin-bottom: var(--gt-space-4);
-      font-size: var(--gt-text-base);
-    }
-    .legal-content ul {
-      list-style: disc;
-      padding-left: var(--gt-space-6);
-      margin-bottom: var(--gt-space-6);
-    }
-    .legal-content a {
-      color: var(--gt-interactive-primary);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-  </style>
-
-  <!-- Prévention du FOUC de thème -->
-  <script>
-    const savedTheme = localStorage.getItem('gt-theme');
-    if (savedTheme === 'dark' || savedTheme === 'light') {
-      document.documentElement.setAttribute('data-theme', savedTheme);
-    }
-  </script>
 </head>
-
 <body>
-  <!-- Lien d'évitement accessibilité -->
-  <a href="#main-content" class="sr-only-focusable">Aller au contenu principal</a>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
 
-  <!-- Barre de Navigation Supérieure -->
-  <header>
-    <nav class="navbar" id="navbar" aria-label="Navigation principale">
-      <div class="container nav-container">
-        <a href="../index.html" class="nav-brand" aria-label="Accueil Growth Together">
-          <img src="../assets/Fichier 239gt logo.svg" alt="Growth Together" class="nav-logo-svg" height="38">
-        </a>
-
-        <div class="nav-menu" id="nav-menu">
-          <a href="../index.html" class="nav-link">Accueil</a>
-          <a href="../index.html#piliers" class="nav-link">Piliers</a>
-          <a href="../index.html#objectifs" class="nav-link">Objectifs</a>
-          <a href="membres-ag.html" class="nav-link">Équipe</a>
-          <a href="../forum/index.html" class="nav-link">Forum 2026</a>
-          <a href="../index.html#contact" class="nav-link">Contact</a>
-          <a href="../index.html#contact" class="btn btn-primary nav-menu-cta">Rejoindre GT</a>
-        </div>
-
-        <div class="nav-actions">
-          <a href="../index.html#contact" class="btn btn-primary btn-sm">Rejoindre GT</a>
-          <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav-menu">
-            <i class="fas fa-bars" aria-hidden="true"></i>
-          </button>
-        </div>
-      </div>
-    </nav>
+  <header class="barre">
+    <div class="large">
+      <a class="logo" href="../index.html"><img src="../assets/logo-gt.svg" alt="Growth Together, accueil" width="1001" height="122"></a>
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <a href="../index.html#mission">Mission</a>
+        <a href="../index.html#actions">Actions</a>
+        <a href="../pages/membres-ag.html">Équipe</a>
+        <a href="../forum/index.html">Forum 2026</a>
+        <a class="btn btn-bleu" href="../index.html#contact">Rejoindre GT</a>
+      </nav>
+      <button class="icone" id="theme" type="button" aria-label="Changer de thème">
+        <svg class="soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500Z"/></svg>
+      </button>
+      <button class="icone ouvrir" id="ouvrir" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <svg class="barres" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <svg class="croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
   </header>
 
-  <!-- Contenu Principal -->
-  <main id="main-content" class="legal-container">
-    <div class="container">
-      <article class="legal-content">
-        <span class="badge badge-pillar" style="margin-bottom: var(--gt-space-3);">Cadre Réglementaire & Transparence</span>
-        <h1 class="display-title">Mentions Légales & <span class="text-elan">Politique de Confidentialité</span></h1>
-
+  <main id="contenu">
+    <div class="large entete"><h1>Mentions légales et confidentialité</h1></div>
+    <div class="large"><article class="legal">
         <h2>1. Identification de l'éditeur</h2>
         <p>Le présent site internet est édité par l'organisation associative suivante :</p>
         <ul>
@@ -133,7 +62,7 @@
           <li><strong>Forme juridique :</strong> Association à but non lucratif régie par la législation marocaine, notamment le Dahir n°1-58-376 du 15 novembre 1958 régissant le droit d'association au Maroc, tel que modifié et complété.</li>
           <li><strong>Siège social :</strong> Casablanca, Royaume du Maroc</li>
           <li><strong>Courriel officiel :</strong> <a href="mailto:agrowthtogether@gmail.com">agrowthtogether@gmail.com</a></li>
-          <li><strong>Téléphone :</strong> +212 0612843918</li>
+          <li><strong>Téléphone :</strong> +212 6 12 84 39 18</li>
           <li><strong>Direction de la publication :</strong> Le Conseil d'Administration de Growth Together.</li>
         </ul>
 
@@ -142,7 +71,7 @@
           Growth Together est une association citoyenne, areligieuse, apolitique et non syndicale. Sa vocation fondamentale est de susciter, accompagner et outiller le déploiement du potentiel entrepreneurial, académique et humain de la jeunesse africaine.
         </p>
         <p>
-          Sa signature institutionnelle est <em>« Ground. Grow. Widen.™ »</em> et sa vision motrice : <em>« Éveillés pour réveiller une génération de jeunes africains acteur de sa propre transformation »</em>.
+          Sa signature institutionnelle est <em>« Ground. Grow. Widen.™ »</em> et sa vision motrice : <em>« Éveillés pour réveiller une génération de jeunes Africains, actrice de sa propre transformation »</em>.
         </p>
 
         <h2>3. Hébergement de la plateforme</h2>
@@ -180,74 +109,37 @@
         <p>
           Le présent site et ses conditions d'utilisation sont régis par le droit marocain. En cas de différend relatif à l'interprétation ou à l'exécution des présentes, les tribunaux compétents de Casablanca seront seuls compétents.
         </p>
-
-        <p style="margin-top: var(--gt-space-8); font-size: var(--gt-text-xs); color: var(--gt-text-muted);">
-          Dernière révision conforme au Design System GT : Septembre 2026.
-        </p>
-      </article>
-    </div>
+        <p class="doux">Dernière mise à jour : décembre 2026.</p>
+    </article></div>
   </main>
 
-  <!-- Footer Institutionnel Nuit Profonde (#091116) -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <!-- 1. Marque -->
-      <div class="footer-brand">
-        <img src="../assets/logo.png" alt="Growth Together" class="footer-logo" width="48" height="42">
-        <div class="footer-baseline">Ground. Grow. Widen.™</div>
-        <p class="footer-quote">
-          « Éveillés pour réveiller une génération de jeunes africains acteur de sa propre transformation. »
-        </p>
-      </div>
-
-      <!-- 2. Démarche -->
-      <div class="footer-column">
-        <h3>Démarche</h3>
-        <ul class="footer-links">
-          <li><a href="../index.html#piliers" class="footer-link">Les 3 Piliers</a></li>
-          <li><a href="../index.html#mission" class="footer-link">Notre Mission</a></li>
-          <li><a href="../index.html#objectifs" class="footer-link">Objectifs</a></li>
-          <li><a href="../index.html#actions" class="footer-link">Formats d'action</a></li>
+  <footer class="pied">
+    <div class="large">
+      <div class="pied-haut">
+        <p class="display">Ground. Grow. Widen.</p>
+        <ul>
+          <li><a href="../index.html#mission">Mission</a></li>
+          <li><a href="../index.html#objectifs">Objectifs</a></li>
+          <li><a href="../index.html#actions">Actions</a></li>
+          <li><a href="../pages/membres-ag.html">Équipe</a></li>
+          <li><a href="../forum/index.html">Forum 2026</a></li>
+        </ul>
+        <ul>
+          <li><a href="mailto:agrowthtogether@gmail.com">Écrire un e-mail</a></li>
+          <li><a href="tel:+212612843918">+212 6 12 84 39 18</a></li>
+          <li><a href="https://www.linkedin.com/company/agrowthtogether/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/growth_together.a" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1Bh3CekVWM/" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
       </div>
-
-      <!-- 3. Organisation -->
-      <div class="footer-column">
-        <h3>Organisation</h3>
-        <ul class="footer-links">
-          <li><a href="membres-ag.html" class="footer-link">Conseil & Équipe</a></li>
-          <li><a href="../forum/index.html" class="footer-link">Forum 2026</a></li>
-          <li><a href="mentions-legales.html" class="footer-link">Mentions Légales</a></li>
-        </ul>
-      </div>
-
-      <!-- 4. Contact -->
-      <div class="footer-column">
-        <h3>Contact</h3>
-        <ul class="footer-links">
-          <li><a href="mailto:agrowthtogether@gmail.com" class="footer-link">agrowthtogether@gmail.com</a></li>
-          <li><a href="tel:+2120612843918" class="footer-link">+212 0612843918</a></li>
-          <li><span class="footer-link">Casablanca, Maroc</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Mention légale basse -->
-    <div class="footer-bottom">
-      <div class="container footer-bottom-content">
-        <p>&copy; 2026 Growth Together (GT). Association à but non lucratif. Tous droits réservés.</p>
-        <p><a href="../index.html">Retourner à la page d'accueil</a></p>
+      <img class="signature" src="../assets/logo-gt.svg" alt="" width="1001" height="122" loading="lazy">
+      <div class="pied-bas">
+        <p>© 2026 Growth Together, association à but non lucratif, Casablanca</p>
+        <a href="../pages/mentions-legales.html">Mentions légales et confidentialité</a>
       </div>
     </div>
   </footer>
 
-  <!-- Commutateur de Thème Accessible -->
-  <button class="theme-toggle-btn" id="theme-toggle" type="button" aria-label="Basculer le mode d'affichage" title="Changer de thème">
-    <i class="fas fa-moon icon-moon" aria-hidden="true"></i>
-    <i class="fas fa-sun icon-sun" aria-hidden="true"></i>
-  </button>
-
-  <!-- Scripts -->
   <script src="../js/main.js"></script>
 </body>
 </html>
