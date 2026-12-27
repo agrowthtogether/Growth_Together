@@ -126,7 +126,7 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .marche h3 { font: 700 clamp(2rem, 3.4vw, 3rem)/1.05 var(--gt-font-display); letter-spacing: -.02em; }
 .marche h3 span { display: block; margin-top: .4rem; font: 600 1.125rem/1.4 var(--gt-font-body); letter-spacing: 0; color: var(--lien); }
 .marche p { margin-top: 1rem; }
-.marche q { display: block; margin-top: 1.25rem; font-weight: 600; quotes: "« " " »"; }
+.marche q { display: block; margin-top: 1rem; max-width: 24ch; font-size: 1.125rem; quotes: "« " " »"; }
 @media (max-width: 860px) {
   .marches { grid-template-columns: minmax(0, 1fr); gap: 2.75rem; }
   .marche, .marche + .marche { padding: 1.75rem 0 0 1.5rem; }
@@ -155,9 +155,9 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .objectifs-cote p { margin-top: .9rem; color: var(--gt-text-muted); }
 .objectifs-cote img { margin-top: 2rem; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 16px; }
 .liste { grid-column: 7 / 13; }
-.liste li { padding-block: 1.75rem; border-top: 1px solid var(--filet); }
+.liste li { padding-block: 1.6rem; border-top: 1px solid var(--filet); }
 .liste li:last-child { border-bottom: 1px solid var(--filet); }
-.liste h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
+.liste h3 { font: 700 clamp(1.4rem, 2.5vw, 2.125rem)/1.2 var(--gt-font-display); letter-spacing: -.01em; text-wrap: balance; }
 .liste p { margin-top: .5rem; color: var(--gt-text-muted); }
 @media (max-width: 860px) { .objectifs { display: block; } .objectifs-cote > div { position: static; } .objectifs-cote { margin-bottom: 2rem; } .liste li { padding-block: 1.25rem; } }
 
@@ -251,7 +251,7 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .programme { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2rem; }
 .programme .tete { grid-column: 1 / 5; margin: 0; align-self: start; position: sticky; top: 112px; }
 .programme ol { grid-column: 6 / 13; }
-.programme li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1.5rem; padding-block: 1.35rem; border-top: 1px solid var(--filet); }
+.programme li { align-items: baseline; display: grid; grid-template-columns: 9.5rem 1fr; gap: 1.5rem; padding-block: 1.35rem; border-top: 1px solid var(--filet); }
 .programme li:last-child { border-bottom: 1px solid var(--filet); }
 .programme time { font: 700 1.25rem/1.35 var(--gt-font-display); color: var(--lien); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .programme li p { margin-top: .2rem; color: var(--gt-text-muted); font-size: 1rem; }
