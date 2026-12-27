@@ -20,3 +20,8 @@ Thumbs.db
 # Fichiers RAW d appareil photo (trop lourds, non utilises par le site)
 *.CR2
 *.cr2
+
+# Donnees personnelles des membres : ne jamais publier
+*.xlsx
+*.xls
+*.csv
