@@ -246,8 +246,8 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .temps h3 { margin-top: 1.1rem; }
 .temps p { margin-top: .35rem; color: var(--gt-text-muted); font-size: 1rem; }
 .temps li { align-self: start; }
-@media (max-width: 960px) { .temps { grid-template-columns: 1fr 1fr; gap: 2rem 1rem; } }
-@media (max-width: 480px) { .temps { grid-template-columns: 1fr; } .temps img { aspect-ratio: 5 / 4; } }
+@media (max-width: 960px) { .temps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; } }
+@media (max-width: 480px) { .temps p { font-size: .9375rem; line-height: 1.45; } }
 .programme { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2rem; }
 .programme .tete { grid-column: 1 / 5; margin: 0; align-self: start; position: sticky; top: 112px; }
 .programme ol { grid-column: 6 / 13; }
