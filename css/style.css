@@ -31,7 +31,7 @@ a { color: inherit; }
 :focus-visible { outline: 2px solid var(--gt-border-focus); outline-offset: 3px; }
 section:focus, main:focus { outline: none; }
 
-h1, .display { font-family: var(--gt-font-display); font-weight: 700; letter-spacing: -.02em; line-height: 1.06; text-wrap: balance; }
+h1, .display { font-family: var(--gt-font-display); font-weight: 700; letter-spacing: -.02em; line-height: 1.06; text-wrap: balance; overflow-wrap: break-word; }
 h1 { font-size: clamp(2.6rem, 5.4vw, 4.5rem); }
 h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.25; text-wrap: balance; }
 h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.35; }
@@ -111,7 +111,7 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
   @keyframes pousse { from { clip-path: inset(100% 0 0 0 round 999px); } to { clip-path: inset(0 0 0 0 round 999px); } }
 }
 @media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; padding-top: 1.5rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); padding-top: 1.5rem; }
   .hero-texte { padding-bottom: 0; }
   .tiges { height: 420px; min-height: 0; }
 }
@@ -128,7 +128,7 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .marche p { margin-top: 1rem; }
 .marche q { display: block; margin-top: 1.25rem; font-weight: 600; quotes: "« " " »"; }
 @media (max-width: 860px) {
-  .marches { grid-template-columns: 1fr; gap: 2.75rem; }
+  .marches { grid-template-columns: minmax(0, 1fr); gap: 2.75rem; }
   .marche, .marche + .marche { padding: 1.75rem 0 0 1.5rem; }
   .marche:nth-child(n) { margin-top: 0; }
   .marche:nth-child(2) { margin-left: 1rem; } .marche:nth-child(3) { margin-left: 2rem; }
@@ -168,7 +168,7 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .mosaique img { width: 100%; height: clamp(220px, 30vw, 420px); object-fit: cover; border-radius: 16px; }
 .mosaique h3 { margin-top: 1.25rem; font-size: 1.375rem; }
 .mosaique p { margin-top: .35rem; color: var(--gt-text-muted); max-width: 54ch; }
-@media (max-width: 700px) { .mosaique li:nth-child(n) { grid-column: 1 / -1; } }
+@media (max-width: 700px) { .mosaique { grid-template-columns: minmax(0, 1fr); } .mosaique li:nth-child(n) { grid-column: auto; } }
 
 /* Panneaux de couleur ----------------------------------------------------------- */
 .panneau { border-radius: clamp(20px, 3vw, 32px); overflow: hidden; }
@@ -201,7 +201,7 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .place { display: flex; flex-direction: column; justify-content: flex-end; align-self: start; aspect-ratio: 3 / 4; padding: clamp(1.1rem, 2vw, 1.75rem); border-radius: 999px 999px 12px 12px; background: var(--gt-color-bleu-brume); color: var(--gt-color-nuit-profonde); }
 .place h3 { margin: 0; font: 700 clamp(1.35rem, 2.2vw, 2rem)/1.1 var(--gt-font-display); }
 .place a { margin-top: .75rem; color: #1C475F; font-weight: 600; font-size: 1rem; text-underline-offset: .25em; }
-@media (max-width: 860px) { .fondateurs { grid-template-columns: 1fr; gap: 2.5rem; max-width: 460px; } .equipe { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; } .equipe h3 { font-size: 1rem; } .equipe p { font-size: .9375rem; } }
+@media (max-width: 860px) { .fondateurs { grid-template-columns: minmax(0, 1fr); gap: 2rem; } .fondateurs li { display: grid; grid-template-columns: 38% minmax(0, 1fr); column-gap: 1.1rem; align-content: start; } .fondateurs img { grid-row: 1 / 5; border-radius: 12px; } .fondateurs h3 { margin-top: 0; font-size: 1.25rem; } .fondateurs p { font-size: 1rem; line-height: 1.45; } .equipe { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; } .equipe h3 { font-size: 1rem; } .equipe p { font-size: .9375rem; } }
 
 /* Contact --------------------------------------------------------------------------- */
 .contact { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2.5rem 2rem; padding: clamp(1.75rem, 5vw, 5rem); }
@@ -266,7 +266,7 @@ main > .bloc:last-of-type { padding-bottom: var(--section); }
 .lieu { display: grid; grid-template-columns: 5fr 7fr; }
 .lieu > div { padding: clamp(1.75rem, 4.5vw, 4.5rem); }
 .lieu p { margin-top: 1rem; }
-@media (max-width: 860px) { .lieu { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .lieu { grid-template-columns: minmax(0, 1fr); } }
 .appel { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: end; padding: clamp(1.75rem, 5vw, 5rem); }
 .appel .actions { margin-top: 1.5rem; }
 @media (max-width: 860px) { .appel { display: block; } .appel > div { margin-top: 1.25rem; } }
